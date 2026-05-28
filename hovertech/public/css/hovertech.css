@@ -1,0 +1,290 @@
+body.hovertech-landing {
+	color: #1f2937;
+}
+
+.hovertech-logo-mark,
+.hovertech-logo-text {
+	display: inline-flex;
+	align-items: center;
+	vertical-align: middle;
+}
+
+.hovertech-logo-mark {
+	justify-content: center;
+	width: 42px;
+	height: 42px;
+	margin-right: 10px;
+	border-radius: 8px;
+	background: #17bebb;
+	color: #071013;
+	font-weight: 800;
+	font-size: 22px;
+}
+
+.hovertech-logo-text {
+	max-width: 210px;
+	color: #ffffff;
+	font-weight: 800;
+	font-size: 18px;
+	line-height: 1.1;
+	letter-spacing: 0;
+	text-transform: uppercase;
+}
+
+.sticky-header .hovertech-logo-text,
+.mobile-menu .hovertech-logo-text {
+	color: #111827;
+}
+
+.banner-section-two {
+	background-color: #071013;
+	background-image: linear-gradient(120deg, rgba(7, 16, 19, 0.94), rgba(20, 59, 67, 0.86)), url("../images/home-2/about-bg.jpg");
+	background-position: center;
+	background-size: cover;
+}
+
+.banner-title .sub-title,
+.section-sub-title .sub-title {
+	color: #17bebb;
+}
+
+.banner-title h1 span,
+.section-title .title span {
+	color: #17bebb;
+}
+
+.banner-desc {
+	max-width: 600px;
+	font-size: 20px;
+	line-height: 1.7;
+}
+
+.banner-btn a,
+.theme-btn.btn-style-one,
+.pricing-btn a,
+.solveta-button a {
+	background: #17bebb;
+	color: #071013;
+	border-radius: 6px;
+	font-weight: 800;
+}
+
+.banner-btn a:hover,
+.theme-btn.btn-style-one:hover,
+.pricing-btn a:hover,
+.solveta-button a:hover {
+	background: #f4d35e;
+	color: #071013;
+}
+
+.service-single-box,
+.pricing-single-bx,
+.blog-single-box,
+.single-testi-box {
+	border-radius: 8px;
+}
+
+.service-title h3 a:hover,
+.portfolio-title h3 a:hover,
+.blog-title h3 a:hover,
+.footer-menu li a:hover {
+	color: #17bebb;
+}
+
+.pricing-main-bx .feature li i {
+	color: #17bebb;
+	margin-right: 8px;
+}
+
+.footer_two {
+	background-color: #071013;
+}
+
+.admin-entry-link {
+	position: fixed;
+	right: 18px;
+	bottom: 82px;
+	z-index: 99;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 46px;
+	height: 46px;
+	border-radius: 8px;
+	background: #17bebb;
+	color: #071013;
+	box-shadow: 0 12px 30px rgba(7, 16, 19, 0.2);
+}
+
+.admin-entry-link:hover {
+	color: #071013;
+	background: #f4d35e;
+}
+
+body.hovertech-admin {
+	margin: 0;
+	background: #f5f7fb;
+	color: #17202a;
+	font-family: Arial, sans-serif;
+}
+
+.cms-shell {
+	display: grid;
+	grid-template-columns: 280px minmax(0, 1fr);
+	min-height: 100vh;
+}
+
+.cms-sidebar {
+	background: #071013;
+	color: #ffffff;
+	padding: 30px 24px;
+}
+
+.cms-brand {
+	display: flex;
+	align-items: center;
+	margin-bottom: 32px;
+}
+
+.cms-sidebar h1 {
+	margin: 0;
+	font-size: 22px;
+	line-height: 1.2;
+}
+
+.cms-sidebar p {
+	margin: 12px 0 24px;
+	color: #cbd5e1;
+	line-height: 1.6;
+}
+
+.cms-sidebar a,
+.cms-sidebar button {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 100%;
+	min-height: 44px;
+	margin-top: 10px;
+	border: 0;
+	border-radius: 6px;
+	background: #17bebb;
+	color: #071013;
+	font-weight: 800;
+	text-decoration: none;
+	cursor: pointer;
+}
+
+.cms-sidebar button.secondary {
+	background: rgba(255, 255, 255, 0.12);
+	color: #ffffff;
+}
+
+.cms-main {
+	padding: 32px;
+}
+
+.cms-topbar {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 18px;
+	margin-bottom: 24px;
+}
+
+.cms-topbar h2 {
+	margin: 0;
+	font-size: 28px;
+}
+
+.cms-status {
+	min-height: 24px;
+	color: #0f766e;
+	font-weight: 700;
+}
+
+.cms-grid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 20px;
+}
+
+.cms-panel {
+	background: #ffffff;
+	border: 1px solid #e5e7eb;
+	border-radius: 8px;
+	padding: 22px;
+	box-shadow: 0 14px 35px rgba(15, 23, 42, 0.06);
+}
+
+.cms-panel.full {
+	grid-column: 1 / -1;
+}
+
+.cms-panel h3 {
+	margin: 0 0 18px;
+	font-size: 20px;
+}
+
+.field {
+	margin-bottom: 14px;
+}
+
+.field label {
+	display: block;
+	margin-bottom: 6px;
+	font-size: 13px;
+	font-weight: 800;
+	color: #374151;
+}
+
+.field input,
+.field textarea {
+	width: 100%;
+	border: 1px solid #d1d5db;
+	border-radius: 6px;
+	padding: 11px 12px;
+	color: #111827;
+	font: inherit;
+}
+
+.field textarea {
+	min-height: 92px;
+	resize: vertical;
+}
+
+.repeater {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 16px;
+}
+
+.repeat-item {
+	border: 1px solid #e5e7eb;
+	border-radius: 8px;
+	padding: 16px;
+	background: #fbfdff;
+}
+
+@media (max-width: 991px) {
+	.cms-shell,
+	.cms-grid,
+	.repeater {
+		grid-template-columns: 1fr;
+	}
+
+	.cms-main {
+		padding: 22px;
+	}
+}
+
+@media (max-width: 575px) {
+	.hovertech-logo-text {
+		max-width: 170px;
+		font-size: 15px;
+	}
+
+	.banner-desc {
+		font-size: 16px;
+	}
+}

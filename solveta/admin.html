@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+	<meta charset="utf-8">
+	<title>CMS - Hovertech Digital Solution</title>
+	<link href="css/fontawesome.css" rel="stylesheet">
+	<link href="css/hovertech.css" rel="stylesheet">
+	<link rel="shortcut icon" href="images/favicon.png" type="image/x-icon">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body class="hovertech-admin">
+	<div class="cms-shell">
+		<aside class="cms-sidebar">
+			<div class="cms-brand">
+				<span class="hovertech-logo-mark">H</span>
+				<h1>Hovertech CMS</h1>
+			</div>
+			<p>Edit konten landing page Hovertech Digital Solution. Data tersimpan di browser ini dan langsung tampil di halaman utama.</p>
+			<a href="index.html"><i class="fa-solid fa-arrow-left"></i>&nbsp; Lihat Website</a>
+			<button class="secondary" type="button" id="resetContent"><i class="fa-solid fa-rotate-left"></i>&nbsp; Reset Konten</button>
+		</aside>
+
+		<main class="cms-main">
+			<div class="cms-topbar">
+				<h2>Pengaturan Konten</h2>
+				<div class="cms-status" id="cmsStatus"></div>
+			</div>
+
+			<form id="cmsForm" class="cms-grid">
+				<section class="cms-panel">
+					<h3>Informasi Brand</h3>
+					<div class="field">
+						<label for="site.name">Nama Brand</label>
+						<input id="site.name" data-path="site.name" type="text">
+					</div>
+					<div class="field">
+						<label for="site.tagline">Tagline</label>
+						<input id="site.tagline" data-path="site.tagline" type="text">
+					</div>
+					<div class="field">
+						<label for="site.email">Email</label>
+						<input id="site.email" data-path="site.email" type="email">
+					</div>
+					<div class="field">
+						<label for="site.phone">Telepon</label>
+						<input id="site.phone" data-path="site.phone" type="text">
+					</div>
+					<div class="field">
+						<label for="site.address">Alamat</label>
+						<input id="site.address" data-path="site.address" type="text">
+					</div>
+					<div class="field">
+						<label for="site.whatsapp">Link WhatsApp / CTA</label>
+						<input id="site.whatsapp" data-path="site.whatsapp" type="url">
+					</div>
+				</section>
+
+				<section class="cms-panel">
+					<h3>Hero</h3>
+					<div class="field">
+						<label for="hero.eyebrow">Teks Kecil</label>
+						<input id="hero.eyebrow" data-path="hero.eyebrow" type="text">
+					</div>
+					<div class="field">
+						<label for="hero.titleLine1">Judul Baris 1</label>
+						<input id="hero.titleLine1" data-path="hero.titleLine1" type="text">
+					</div>
+					<div class="field">
+						<label for="hero.titleLine2">Judul Baris 2</label>
+						<input id="hero.titleLine2" data-path="hero.titleLine2" type="text">
+					</div>
+					<div class="field">
+						<label for="hero.description">Deskripsi</label>
+						<textarea id="hero.description" data-path="hero.description"></textarea>
+					</div>
+					<div class="field">
+						<label for="hero.buttonText">Tombol</label>
+						<input id="hero.buttonText" data-path="hero.buttonText" type="text">
+					</div>
+				</section>
+
+				<section class="cms-panel full">
+					<h3>Tentang</h3>
+					<div class="cms-grid">
+						<div>
+							<div class="field">
+								<label for="about.eyebrow">Teks Kecil</label>
+								<input id="about.eyebrow" data-path="about.eyebrow" type="text">
+							</div>
+							<div class="field">
+								<label for="about.titleLine1">Judul Baris 1</label>
+								<input id="about.titleLine1" data-path="about.titleLine1" type="text">
+							</div>
+							<div class="field">
+								<label for="about.titleLine2">Judul Baris 2</label>
+								<input id="about.titleLine2" data-path="about.titleLine2" type="text">
+							</div>
+						</div>
+						<div>
+							<div class="field">
+								<label for="about.description">Deskripsi</label>
+								<textarea id="about.description" data-path="about.description"></textarea>
+							</div>
+							<div class="field">
+								<label for="about.value1Title">Value 1</label>
+								<input id="about.value1Title" data-path="about.value1Title" type="text">
+							</div>
+							<div class="field">
+								<label for="about.value1Text">Deskripsi Value 1</label>
+								<textarea id="about.value1Text" data-path="about.value1Text"></textarea>
+							</div>
+							<div class="field">
+								<label for="about.value2Title">Value 2</label>
+								<input id="about.value2Title" data-path="about.value2Title" type="text">
+							</div>
+							<div class="field">
+								<label for="about.value2Text">Deskripsi Value 2</label>
+								<textarea id="about.value2Text" data-path="about.value2Text"></textarea>
+							</div>
+						</div>
+					</div>
+				</section>
+
+				<section class="cms-panel full">
+					<h3>Layanan</h3>
+					<div class="repeater" data-repeat="services"></div>
+				</section>
+
+				<section class="cms-panel full">
+					<h3>Proses</h3>
+					<div class="repeater" data-repeat="process"></div>
+				</section>
+
+				<section class="cms-panel full">
+					<h3>Portfolio</h3>
+					<div class="repeater" data-repeat="portfolio"></div>
+				</section>
+
+				<section class="cms-panel full">
+					<h3>Paket Harga</h3>
+					<div class="repeater" data-repeat="pricing"></div>
+				</section>
+
+				<section class="cms-panel full">
+					<h3>FAQ</h3>
+					<div class="repeater" data-repeat="faqs"></div>
+				</section>
+
+				<section class="cms-panel full">
+					<h3>Testimoni</h3>
+					<div class="repeater" data-repeat="testimonials"></div>
+				</section>
+
+				<section class="cms-panel full">
+					<h3>Blog</h3>
+					<div class="repeater" data-repeat="blogs"></div>
+				</section>
+			</form>
+		</main>
+	</div>
+
+	<script src="js/hovertech-cms.js"></script>
+	<script>
+		(function () {
+			"use strict";
+
+			var form = document.getElementById("cmsForm");
+			var status = document.getElementById("cmsStatus");
+			var content = HovertechCMS.getContent();
+
+			var repeatFields = {
+				services: ["title", "text"],
+				process: ["title", "text"],
+				portfolio: ["category", "title"],
+				pricing: ["name", "price", "text", "features"],
+				faqs: ["question", "answer"],
+				testimonials: ["name", "quote"],
+				blogs: ["title", "excerpt"]
+			};
+
+			function getByPath(object, path) {
+				return path.split(".").reduce(function (value, key) {
+					return value ? value[key] : "";
+				}, object);
+			}
+
+			function setByPath(object, path, value) {
+				var keys = path.split(".");
+				var last = keys.pop();
+				var target = keys.reduce(function (current, key) {
+					current[key] = current[key] || {};
+					return current[key];
+				}, object);
+				target[last] = value;
+			}
+
+			function labelText(key) {
+				return key
+					.replace("title", "Judul")
+					.replace("text", "Deskripsi")
+					.replace("category", "Kategori")
+					.replace("name", "Nama")
+					.replace("price", "Harga")
+					.replace("features", "Fitur")
+					.replace("question", "Pertanyaan")
+					.replace("answer", "Jawaban")
+					.replace("quote", "Kutipan")
+					.replace("excerpt", "Ringkasan");
+			}
+
+			function renderRepeaters() {
+				document.querySelectorAll("[data-repeat]").forEach(function (container) {
+					var group = container.getAttribute("data-repeat");
+					var fields = repeatFields[group];
+					container.innerHTML = "";
+
+					(content[group] || []).forEach(function (item, index) {
+						var wrapper = document.createElement("div");
+						wrapper.className = "repeat-item";
+						wrapper.innerHTML = "<h4>Item " + (index + 1) + "</h4>";
+
+						fields.forEach(function (field) {
+							var path = group + "." + index + "." + field;
+							var fieldWrap = document.createElement("div");
+							fieldWrap.className = "field";
+							var isLong = field === "text" || field === "features" || field === "answer" || field === "quote" || field === "excerpt";
+							fieldWrap.innerHTML = '<label for="' + path + '">' + labelText(field) + '</label>' +
+								(isLong
+									? '<textarea id="' + path + '" data-path="' + path + '"></textarea>'
+									: '<input id="' + path + '" data-path="' + path + '" type="text">');
+							wrapper.appendChild(fieldWrap);
+						});
+
+						container.appendChild(wrapper);
+					});
+				});
+			}
+
+			function fillForm() {
+				renderRepeaters();
+				form.querySelectorAll("[data-path]").forEach(function (field) {
+					field.value = getByPath(content, field.getAttribute("data-path")) || "";
+				});
+			}
+
+			function save() {
+				form.querySelectorAll("[data-path]").forEach(function (field) {
+					setByPath(content, field.getAttribute("data-path"), field.value);
+				});
+				HovertechCMS.saveContent(content);
+				status.textContent = "Tersimpan otomatis";
+				clearTimeout(window.__cmsStatusTimer);
+				window.__cmsStatusTimer = setTimeout(function () {
+					status.textContent = "";
+				}, 1800);
+			}
+
+			form.addEventListener("input", save);
+
+			document.getElementById("resetContent").addEventListener("click", function () {
+				if (!confirm("Reset semua konten ke default Hovertech?")) return;
+				HovertechCMS.reset();
+				content = HovertechCMS.getContent();
+				fillForm();
+				status.textContent = "Konten direset";
+			});
+
+			fillForm();
+		})();
+	</script>
+</body>
+
+</html>
