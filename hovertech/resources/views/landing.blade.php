@@ -32,6 +32,12 @@
                 return $image;
             }
 
+            $publicPath = public_path($image);
+
+            if (is_file($publicPath)) {
+                return asset($image) . '?v=' . filemtime($publicPath);
+            }
+
             return asset($image);
         };
     @endphp
