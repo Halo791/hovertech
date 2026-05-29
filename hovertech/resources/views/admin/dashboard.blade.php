@@ -34,6 +34,20 @@
             <form method="post" action="{{ route('admin.update') }}">
                 @csrf
                 <section class="ht-admin-panel">
+                    <h2 class="h4 mb-3">Panduan Ukuran Gambar Landing Page</h2>
+                    <div class="ht-admin-image-guide">
+                        <div><strong>Hero utama</strong><span>900 x 720 px</span><small>Visual besar di bagian pertama halaman. Default asset: images/hovertech/banner-main.png.</small></div>
+                        <div><strong>Tentang Hovertech</strong><span>760 x 780 px</span><small>Foto/ilustrasi di section Tentang. Saat ini masih memakai aset template.</small></div>
+                        <div><strong>Layanan</strong><span>600 x 450 px</span><small>Rasio 4:3. Isi field gambar dengan link Google Drive atau URL gambar.</small></div>
+                        <div><strong>Proses Kerja</strong><span>520 x 420 px</span><small>Rasio mendekati 5:4. Isi field gambar dengan link Google Drive atau URL gambar.</small></div>
+                        <div><strong>Portfolio</strong><span>740 x 560 px</span><small>Rasio 4:3. Gunakan gambar yang menunjukkan hasil/project.</small></div>
+                        <div><strong>Blog/Insight</strong><span>740 x 560 px</span><small>Rasio 4:3. Cocok untuk thumbnail artikel.</small></div>
+                        <div><strong>FAQ</strong><span>700 x 620 px</span><small>Visual pendukung di section FAQ. Saat ini masih memakai aset template.</small></div>
+                    </div>
+                    <p class="mb-0 mt-3 ht-admin-help">Untuk Google Drive: upload gambar ke Drive, set akses menjadi "Anyone with the link", lalu paste link share ke field <strong>Link GDrive/URL Gambar</strong>.</p>
+                </section>
+
+                <section class="ht-admin-panel">
                     <h2 class="h4 mb-3">Informasi Brand</h2>
                     <div class="ht-admin-grid">
                         @foreach ([
@@ -46,6 +60,7 @@
                             'hero_eyebrow' => 'Hero Teks Kecil',
                             'hero_title_1' => 'Hero Judul 1',
                             'hero_title_2' => 'Hero Judul 2',
+                            'hero_image' => 'Hero Link GDrive/Asset Gambar',
                             'hero_button' => 'Hero Tombol',
                         ] as $key => $label)
                             <div class="ht-admin-field">
@@ -92,21 +107,21 @@
                     'title' => 'Layanan',
                     'name' => 'services',
                     'items' => $services,
-                    'fields' => ['title' => 'Judul', 'description' => 'Deskripsi', 'image' => 'Path Gambar', 'sort_order' => 'Urutan'],
+                    'fields' => ['title' => 'Judul', 'description' => 'Deskripsi', 'image' => 'Link GDrive/URL Gambar', 'sort_order' => 'Urutan'],
                 ])
 
                 @include('admin.partials.editable-section', [
                     'title' => 'Proses',
                     'name' => 'process_steps',
                     'items' => $processSteps,
-                    'fields' => ['title' => 'Judul', 'description' => 'Deskripsi', 'image' => 'Path Gambar', 'sort_order' => 'Urutan'],
+                    'fields' => ['title' => 'Judul', 'description' => 'Deskripsi', 'image' => 'Link GDrive/URL Gambar', 'sort_order' => 'Urutan'],
                 ])
 
                 @include('admin.partials.editable-section', [
                     'title' => 'Portfolio',
                     'name' => 'portfolio_items',
                     'items' => $portfolioItems,
-                    'fields' => ['title' => 'Judul', 'category' => 'Kategori', 'image' => 'Path Gambar', 'sort_order' => 'Urutan'],
+                    'fields' => ['title' => 'Judul', 'category' => 'Kategori', 'image' => 'Link GDrive/URL Gambar', 'sort_order' => 'Urutan'],
                 ])
 
                 @include('admin.partials.editable-section', [
@@ -135,7 +150,7 @@
                     'title' => 'Blog',
                     'name' => 'blog_posts',
                     'items' => $blogPosts,
-                    'fields' => ['title' => 'Judul', 'excerpt' => 'Ringkasan', 'image' => 'Path Gambar', 'published_at' => 'Tanggal', 'sort_order' => 'Urutan'],
+                    'fields' => ['title' => 'Judul', 'excerpt' => 'Ringkasan', 'image' => 'Link GDrive/URL Gambar', 'published_at' => 'Tanggal', 'sort_order' => 'Urutan'],
                 ])
 
                 <section class="ht-admin-panel">

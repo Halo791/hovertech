@@ -9,6 +9,9 @@
                         <label>{{ $label }}</label>
                         @if (in_array($field, ['description', 'answer', 'quote', 'excerpt', 'features'], true))
                             <textarea name="{{ $name }}[{{ $item->id }}][{{ $field }}]">@if ($field === 'features'){{ implode("\n", $item->features ?? []) }}@else{{ $item->{$field} }}@endif</textarea>
+                        @elseif ($field === 'image')
+                            <input name="{{ $name }}[{{ $item->id }}][{{ $field }}]" value="{{ $item->{$field} }}" placeholder="https://drive.google.com/file/d/FILE_ID/view atau https://...">
+                            <small class="ht-admin-help">Gunakan link Google Drive dengan akses "Anyone with the link", atau URL gambar langsung. Path lokal lama tetap bisa dipakai.</small>
                         @else
                             <input name="{{ $name }}[{{ $item->id }}][{{ $field }}]" value="{{ $item->{$field} }}">
                         @endif

@@ -26,6 +26,7 @@ class DatabaseSeeder extends Seeder
             'hero_eyebrow' => 'Welcome to Hovertech',
             'hero_title_1' => 'Digital Solution',
             'hero_title_2' => 'For Modern Business',
+            'hero_image' => 'images/hovertech/banner-main.png',
             'hero_description' => 'Kami membantu bisnis membangun website, sistem operasional, aplikasi, dan strategi digital yang cepat, aman, dan siap berkembang.',
             'hero_button' => 'Konsultasi Sekarang',
             'about_eyebrow' => 'Tentang Hovertech',

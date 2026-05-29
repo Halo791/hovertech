@@ -12,6 +12,204 @@ body.hovertech-site {
     color: var(--ht-text);
 }
 
+body.solveta-hovertech {
+    background: #fff;
+}
+
+.solveta-hovertech .page-wrapper {
+    overflow: hidden;
+}
+
+.ht-solveta-header .main-box {
+    padding: 0 54px;
+}
+
+.ht-solveta-logo {
+    min-width: 300px;
+}
+
+.ht-solveta-logo .ht-logo-text {
+    color: #071013;
+}
+
+.ht-solveta-logo:hover {
+    color: #fff;
+}
+
+.ht-solveta-nav {
+    display: flex;
+    gap: 28px;
+}
+
+.ht-solveta-nav > li {
+    padding: 35px 0;
+}
+
+.ht-solveta-nav > li > a {
+    color: #071013;
+    font-weight: 800;
+}
+
+.ht-solveta-nav > li > a:hover {
+    color: var(--ht-cyan);
+}
+
+.ht-solveta-hero {
+    min-height: 780px;
+}
+
+.ht-solveta-hero .banner-desc {
+    max-width: 680px;
+}
+
+.ht-solveta-hero-visual {
+    position: relative;
+    padding: 28px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.ht-solveta-hero-visual img {
+    width: 100%;
+    display: block;
+}
+
+.ht-about-values .icon {
+    width: 66px;
+    height: 66px;
+    border-radius: 8px;
+    background: rgba(63, 0, 255, 0.08);
+    color: #3f00ff;
+    font-size: 28px;
+}
+
+.solveta-hovertech .process-section {
+    padding-top: 110px;
+}
+
+.solveta-hovertech .portfolio-section-two .col-lg-4 {
+    margin-bottom: 30px;
+}
+
+.solveta-hovertech .pricing-main-bx {
+    height: 100%;
+}
+
+.solveta-hovertech .pricing-main-bx.active .pricing-single-bx {
+    border-color: #3f00ff;
+}
+
+.solveta-hovertech .feature ul {
+    padding-left: 0;
+}
+
+.solveta-hovertech .feature li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.solveta-hovertech .feature li i {
+    color: #3f00ff;
+    margin-top: 4px;
+}
+
+.ht-solveta-faq {
+    padding: 110px 0;
+    background: #f7fafc;
+}
+
+.ht-faq-accordion .accordion-item {
+    margin-bottom: 14px;
+    border: 1px solid var(--ht-line);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.ht-faq-accordion .accordion-button {
+    font-weight: 900;
+}
+
+.ht-faq-accordion .accordion-button:not(.collapsed) {
+    background: #eef2ff;
+    color: #3f00ff;
+}
+
+.ht-testimonial-section,
+.ht-blog-section,
+.solveta-hovertech .contact-section {
+    padding: 110px 0;
+}
+
+.ht-testimonial-card,
+.ht-blog-card {
+    height: 100%;
+    border: 1px solid var(--ht-line);
+    border-radius: 8px;
+    background: #fff;
+}
+
+.ht-testimonial-card {
+    padding: 32px;
+}
+
+.ht-testimonial-card p,
+.ht-blog-card p {
+    color: var(--ht-muted);
+    line-height: 1.7;
+}
+
+.ht-testimonial-card h4 {
+    margin: 24px 0 4px;
+    font-size: 22px;
+}
+
+.ht-testimonial-card span {
+    color: #3f00ff;
+    font-weight: 800;
+}
+
+.ht-blog-section {
+    background: #f7fafc;
+}
+
+.ht-blog-card {
+    overflow: hidden;
+}
+
+.ht-blog-card img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.ht-blog-card div {
+    padding: 26px;
+}
+
+.ht-blog-card h3 {
+    margin-bottom: 12px;
+    font-size: 24px;
+}
+
+.ht-solveta-form .row {
+    row-gap: 16px;
+}
+
+.ht-solveta-form input,
+.ht-solveta-form textarea {
+    background: #fff;
+}
+
+.ht-solveta-form button {
+    border: 0;
+}
+
+.ht-solveta-footer {
+    background: #071013;
+}
+
 .ht-header {
     position: sticky;
     top: 0;
@@ -408,7 +606,62 @@ body.hovertech-site {
     font-weight: 800;
 }
 
+.ht-admin-image-guide {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.ht-admin-image-guide div {
+    padding: 16px;
+    border: 1px solid var(--ht-line);
+    border-radius: 8px;
+    background: #fbfdff;
+}
+
+.ht-admin-image-guide strong,
+.ht-admin-image-guide span,
+.ht-admin-image-guide small,
+.ht-admin-help {
+    display: block;
+}
+
+.ht-admin-image-guide span {
+    margin: 5px 0;
+    color: #3f00ff;
+    font-size: 18px;
+    font-weight: 900;
+}
+
+.ht-admin-image-guide small,
+.ht-admin-help {
+    color: var(--ht-muted);
+    line-height: 1.5;
+}
+
 @media (max-width: 991px) {
+    .ht-solveta-header .main-box {
+        padding: 0 18px;
+    }
+
+    .ht-solveta-logo {
+        min-width: 0;
+    }
+
+    .ht-solveta-nav,
+    .ht-solveta-header .menu-btn {
+        display: none;
+    }
+
+    .ht-solveta-hero {
+        min-height: auto;
+        padding: 110px 0 80px;
+    }
+
+    .ht-solveta-hero-visual {
+        margin-top: 34px;
+    }
+
     .ht-nav {
         display: none;
     }
@@ -422,6 +675,7 @@ body.hovertech-site {
     .ht-two-col,
     .ht-grid-4,
     .ht-grid-3,
+    .ht-admin-image-guide,
     .ht-admin-shell,
     .ht-admin-grid {
         grid-template-columns: 1fr;

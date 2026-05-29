@@ -19,7 +19,9 @@ COPY docker/apache/000-default.conf /etc/apache2/sites-available/000-default.con
 WORKDIR /var/www/html
 
 COPY . .
-RUN composer install --no-dev --prefer-dist --no-interaction --no-progress --optimize-autoloader \
+RUN mkdir -p storage/app storage/framework/cache storage/framework/sessions storage/framework/views storage/logs bootstrap/cache \
+    && chown -R www-data:www-data storage bootstrap/cache \
+    && composer install --no-dev --prefer-dist --no-interaction --no-progress --optimize-autoloader \
     && chmod +x docker/entrypoint.sh \
     && chown -R www-data:www-data storage bootstrap/cache
 
